@@ -2,6 +2,22 @@
 
 Ferramenta independente de apoio à mesa, com fichas automáticas, escolhas de poderes, progressão por NEX, rituais, rolagens, combate, histórico e inventário integrado.
 
+## Interface 2.0 — versão funcional (dezembro de 2026)
+
+O antigo protótipo visual agora usa o **sistema real** em `index.html` e `visual-v2.html`, ambos com a mesma lógica, login, armazenamento, controles e personagens. A versão demonstrativa anterior foi preservada na branch `backup-prototipo-demo-2026-12-02`.
+
+- **Painel inicial reimaginado:** mostra os agentes existentes na conta ativa e os valores atuais de PV, PE e Sanidade. Botões abrem a ficha real ou rolam o atributo do agente selecionado.
+- **Atributos nos hexágonos transparentes:** números dinâmicos, sem fundos nem bordas adicionais, com o motor de rolagens existente.
+- **Personagens em cartões:** lista os agentes armazenados, não personagens de demonstração.
+- **Dados personalizados:** somas de dados como `2d20+5-1d6`, registro no histórico e até 20 fórmulas por personagem. As fórmulas são guardadas em `opCustomDice` dentro da própria ficha, preservadas também ao editar o personagem e sincronizadas pelo fluxo de cofre já existente. O rolador personalizado soma resultados; para regras de atributo de Ordem Paranormal, utilize os testes específicos da ficha.
+- **Tradutor paranormal:** converte caracteres para os símbolos fornecidos e exporta uma imagem.
+- **Demais sistemas:** inventário, rituais, combate, painel do mestre, automações e autenticação continuam utilizando seus módulos originais. O projeto **não migrou nem redefiniu** as tabelas Supabase.
+
+Arquivos adicionais: `visual-v2-production.js`, `visual-v2-production.css`, `visual-v2-extras.js`, `visual-v2-extras.css`, `visual-v2.js`, `visual-v2.css` e `assets/visual-v2-imagens.js`.
+
+A versão funcional depende de hospedagem HTTP/HTTPS para login e sincronização online; abrir `index.html` pelo sistema de arquivos não garante o funcionamento do Supabase. A publicação por GitHub Pages deve ser configurada/verificada separadamente.
+
+
 ## Abrir o jogo
 
 Abra o arquivo [index.html](./index.html) no navegador ou publique o repositório com GitHub Pages para acessá-lo por um endereço web.
@@ -30,7 +46,7 @@ Abra o arquivo [index.html](./index.html) no navegador ou publique o repositóri
 
 ## Armazenamento
 
-As fichas, inventários e histórico são salvos no armazenamento local do navegador (`localStorage`). Eles ficam neste navegador e dispositivo; não são sincronizados automaticamente entre aparelhos. Exporte ou faça cópias de segurança dos dados antes de limpar os dados do navegador.
+No modo local, as fichas, inventário e histórico ficam somente no navegador (`localStorage`). Quando a conta online está ativa e o Supabase configurado, os dados do cofre de personagens são sincronizados pelo módulo de contas. Mantenha cópias de segurança e evite editar a mesma conta em dois aparelhos simultaneamente.
 
 ## Referência de regras
 
