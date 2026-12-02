@@ -1,0 +1,89 @@
+/* O OUTRO LADO 2.0 — produção visual. Mantém a lógica real do sistema. */
+#v-home .hero.op2-production-hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(280px,.85fr);
+  align-items:center;gap:clamp(22px,4vw,64px);min-height:390px;padding:clamp(28px,4vw,48px);
+  background:radial-gradient(circle at 80% 20%,#86394333,transparent 42%),
+  radial-gradient(circle at 12% 100%,#6c473426,transparent 40%),
+  linear-gradient(125deg,#18131b 0%,#0b0b11 65%,#21161e 100%);border:1px solid #76505582}
+#v-home .hero.op2-production-hero:before{opacity:.065;right:17%;bottom:5%}
+#v-home .hero.op2-production-hero:after{content:''}
+#v-home .op2-hero-copy{min-width:0;position:relative;z-index:1}
+#v-home .op2-hero-copy h2{font:600 clamp(31px,3.7vw,57px)/1.17 'Cinzel',Georgia,serif;letter-spacing:.012em;
+  color:#f3e4d8;text-wrap:balance;margin:22px 0}
+#v-home .op2-hero-copy h2 em{font-style:normal;color:#d68d84}
+#v-home .op2-hero-copy p{max-width:570px;line-height:1.8;font-size:14px}
+#v-home .op2-hero-copy .eyebrow{display:flex;gap:9px;align-items:center}
+#v-home .op2-hero-copy .eyebrow:before{content:'✣';color:#da9c87}
+#v-home .op2-hero-copy .actions{margin-top:25px;flex-wrap:wrap}
+#v-home .op2-casefile{border:1px solid #704c54b5;min-height:284px;background:
+  radial-gradient(circle at 80% 1%,#8e47472c,transparent 40%),linear-gradient(158deg,#252029f3,#151218f5);
+  border-radius:19px;padding:21px 22px;box-shadow:0 18px 45px #0006;position:relative;z-index:1;
+  overflow:hidden}
+#v-home .op2-casefile:after{content:'✣';position:absolute;right:-24px;bottom:-68px;color:#b76a6240;
+  font:200px Georgia,serif;pointer-events:none}
+.op2-casefile .op2-filehead{display:flex;align-items:center;justify-content:space-between;
+  gap:10px;border-bottom:1px solid #73535454;padding-bottom:13px;margin-bottom:16px}
+.op2-casefile .op2-filehead strong{font:600 12px 'Cinzel',Georgia,serif;letter-spacing:.1em;color:#e6c5ac}
+.op2-casefile .op2-filehead span{color:#e29c91;font-size:10px}
+.op2-casefile .op2-charline{display:flex;align-items:center;gap:14px;margin-bottom:14px}
+.op2-casefile .op2-avatar{flex:none;width:57px;height:57px;display:grid;place-items:center;
+  border:1px solid #9e6666;border-radius:12px;background:#ac615621;color:#f6cfbd;font:600 29px 'Cinzel',Georgia,serif}
+.op2-casefile .op2-charname{font:600 19px 'Cinzel',Georgia,serif;color:#f7e6d8;overflow-wrap:anywhere}
+.op2-casefile .op2-subname{font-size:12px;color:#a99ca4;margin-top:4px}
+.op2-casefile .op2-resourceline{margin-top:11px;display:grid;grid-template-columns:73px 1fr 76px;gap:7px;align-items:center;
+  font-size:11px;color:#c6b7bf}
+.op2-resourceline b{text-align:right;font-size:12px;color:#f3dfd4}
+.op2-resourceline .track{height:5px;border-radius:9px;background:#342d35;overflow:hidden}
+.op2-resourceline .track>span{display:block;height:100%;background:#c85a64;border-radius:9px}
+.op2-resourceline.pe .track>span{background:#d2ad60}
+.op2-resourceline.san .track>span{background:#7f9bd1}
+.op2-casefile .op2-caseactions{display:flex;gap:8px;position:relative;z-index:2;margin-top:19px;flex-wrap:wrap}
+.op2-casefile .op2-caseactions button{font-size:12px}
+.op2-casefile .op2-empty{display:grid;min-height:150px;place-items:center;color:#c2aeb7;
+ font-size:14px;text-align:center;max-width:290px;margin:auto;line-height:1.7}
+#v-home .op2-home-roster{margin-top:14px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+#v-home .op2-miniagent{padding:16px 18px;display:grid;gap:13px;min-width:0;cursor:pointer;text-align:left;
+  color:#f1e5d9;border:1px solid #5a444e;background:linear-gradient(135deg,#1e1820,#121118);border-radius:14px}
+#v-home .op2-miniagent:hover,#v-home .op2-miniagent:focus-visible{border-color:#ba766a;outline:none;
+  background:linear-gradient(135deg,#2b1b25,#15121a);transform:translateY(-2px)}
+#v-home .op2-minihead{display:flex;align-items:center;gap:12px;min-width:0}
+#v-home .op2-miniavatar{width:38px;height:38px;flex:none;display:grid;place-items:center;background:#9b5b4a28;
+  border:1px solid #775058;border-radius:10px;color:#edd0c0;font:600 18px 'Cinzel',Georgia,serif}
+#v-home .op2-mininame{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:800;font-size:14px}
+#v-home .op2-miniclass{font-size:11px;color:#b09da9}
+#v-home .op2-minidata{display:flex;gap:9px;flex-wrap:wrap;font-size:11px;color:#cfb9b7;border-top:1px solid #49343c;
+ padding-top:12px}
+#v-home .op2-home-empty{grid-column:1/-1;padding:26px;text-align:center;border:1px dashed #6a454c;
+ border-radius:14px;color:#b7a6b1}
+#v-home .op2-home-agents-head{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-top:18px}
+#v-home .op2-home-agents-head h2{font:600 20px 'Cinzel',Georgia,serif;margin:0;color:#f3e0d6}
+/* Dados personalizados da ficha — persistidos no cofre do agente */
+#op2-custom-dice{border:1px solid #63444f;background:linear-gradient(145deg,#1d1821,#100e15);padding:20px}
+#op2-custom-dice h3{font:600 19px 'Cinzel',Georgia,serif;letter-spacing:.015em;color:#f0e1d5;margin:0 0 6px}
+#op2-custom-dice .op2-dice-head{display:flex;justify-content:space-between;gap:14px;align-items:center;margin-bottom:17px}
+#op2-custom-dice .op2-dice-head p{font-size:12px;color:#bbadb4;margin:5px 0 0}
+#op2-custom-dice .op2-dice-fields{display:grid;grid-template-columns:1fr minmax(100px,165px) auto auto;gap:8px}
+#op2-custom-dice input{min-width:0;width:100%;border-radius:9px;border:1px solid #66505b;
+ background:#0f0e14;color:#fff0e8;padding:10px 12px;font:13px 'DM Sans',sans-serif}
+#op2-custom-dice input:focus{outline:2px solid #b16b6e55;border-color:#b16b6e}
+#op2-custom-dice label{display:grid;gap:5px;color:#bfaeb6;font-size:11px}
+#op2-custom-dice .op2-dice-result{margin-top:14px;border:1px solid #5d4148;border-radius:11px;padding:12px;
+ background:#121016;color:#ddcfcd;line-height:1.6;font-size:13px}
+#op2-custom-dice .op2-dice-result strong{font-size:24px;color:#f1cbb4}
+#op2-custom-dice .op2-dice-saved{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+#op2-custom-dice .op2-saved{display:inline-flex;align-items:center;gap:8px;border:1px solid #6d5258;
+  border-radius:10px;padding:6px;background:#211921;color:#ecdcd5}
+#op2-custom-dice .op2-saved>button{border:0;background:none;color:inherit;cursor:pointer;padding:6px}
+#op2-custom-dice .op2-saved>button:hover{color:#ffb3a5}
+#op2-custom-dice .op2-error{color:#f4a1a1}
+#op2-custom-dice .op2-info{color:#a99ca8;font-size:11px;margin-top:8px}
+@media(max-width:1150px){#v-home .hero.op2-production-hero{grid-template-columns:1fr 1fr;gap:22px}
+ #v-home .op2-home-roster{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:930px){#v-home .hero.op2-production-hero{grid-template-columns:1fr}
+ #v-home .op2-casefile{max-width:620px;width:100%}}
+@media(max-width:690px){#v-home .op2-home-roster{grid-template-columns:1fr}
+ #v-home .hero.op2-production-hero{padding:21px 18px;gap:18px}
+ #v-home .op2-hero-copy h2{font-size:29px}
+ #op2-custom-dice .op2-dice-fields{grid-template-columns:1fr 1fr}
+ #op2-custom-dice .op2-dice-fields .op2-formula{grid-column:1/-1}
+ #op2-custom-dice .op2-dice-fields .op2-name{grid-column:1/-1}
+}
