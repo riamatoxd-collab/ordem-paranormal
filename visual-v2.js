@@ -140,8 +140,8 @@
     const link=document.createElement('a');
     link.href='./visual-v2.html'; link.target='_blank'; link.rel='noopener noreferrer';
     link.className='btn op-preview-link';
-    link.title='Conceito visual independente com dados de demonstração';
-    link.textContent='✧ Ver conceito 2.0 (prévia)';
+    link.title='Abrir o aplicativo completo com suas fichas reais';
+    link.textContent='✧ Abrir versão completa';
     actions.append(link);
   }
   function initialize(){
