@@ -1,0 +1,24 @@
+/* Complementos da reimaginação: cartões reais de personagens e barras de recursos. */
+#v-visual-cards .op-character-toolbar {display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin-bottom:20px}
+#v-visual-cards .op-character-toolbar h2{margin:0 0 4px;font:600 26px 'Cinzel',Georgia,serif}
+#v-visual-cards .op-character-toolbar p{margin:0;color:#bfb1b7}
+#v-visual-cards .op-character-search{padding:11px 15px;width:min(100%,320px);border:1px solid #695158;color:#efe4dc;background:#110f15;border-radius:10px}
+#v-visual-cards .op-character-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+#v-visual-cards .op-character-card{display:flex;flex-direction:column;min-height:264px;padding:0;overflow:hidden}
+#v-visual-cards .op-character-head{display:flex;align-items:center;gap:13px;padding:21px 18px 18px;
+ background:radial-gradient(ellipse at 94% 8%,#8f464124,transparent 55%);border-bottom:1px solid #5b434a}
+#v-visual-cards .op-character-avatar{flex:none;display:grid;place-items:center;width:54px;height:54px;
+ border:1px solid #785357;border-radius:13px;background:#4b30364d;font:600 25px 'Cinzel',serif;color:#e8bdb3}
+#v-visual-cards .op-character-name{font-weight:800;font-size:16px;color:#f5e4d7;overflow-wrap:anywhere}
+#v-visual-cards .op-character-sub{font-size:12px;color:#bdabb4;margin-top:3px}
+#v-visual-cards .op-character-data{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:20px 18px}
+#v-visual-cards .op-character-data dt{color:#b9a0aa;font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+#v-visual-cards .op-character-data dd{margin:4px 0 0;color:#eaded8;font-size:13px;overflow-wrap:anywhere}
+#v-visual-cards .op-character-foot{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #534048;padding:11px 16px}
+#v-visual-cards .op-empty-characters{text-align:center;padding:65px 20px;color:#c7bac0;border:1px dashed #60454b;border-radius:15px}
+#agentDetail .op-meter{margin-top:9px;width:100%;height:6px;background:#322c33;border-radius:50px;overflow:hidden}
+#agentDetail .op-meter-fill{display:block;height:100%;max-width:100%;border-radius:50px;background:linear-gradient(90deg,#a64a4d,#f18e87);transition:width .25s}
+#agentDetail .resource .res:nth-child(2) .op-meter-fill{background:linear-gradient(90deg,#ac8145,#eac475)}
+#agentDetail .resource .res:nth-child(3) .op-meter-fill{background:linear-gradient(90deg,#487cb6,#89baf0)}
+@media(max-width:1150px){#v-visual-cards .op-character-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){#v-visual-cards .op-character-grid{grid-template-columns:1fr}}
