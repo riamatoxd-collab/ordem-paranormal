@@ -1,0 +1,107 @@
+/* O Outro Lado 2.0 — identidade visual integrada ao sistema original.
+   Não altera a lógica de fichas, autenticação, rituais nem Supabase. */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap');
+:root {
+  --bg:#09090d; --p:#17141a; --p2:#100e14; --line:#3b3039;
+  --muted:#b3a7ad; --txt:#f5f0e9; --red:#e0756d; --gold:#d7bc8d;
+  --green:#9acbb5;
+}
+body {color:var(--txt);font-family:'DM Sans',Inter,system-ui,sans-serif;
+  background:radial-gradient(ellipse at 70% 5%,#66263025,transparent 35%),
+  radial-gradient(ellipse at 12% 78%,#5a371c22,transparent 39%),
+  linear-gradient(145deg,#0c0b10 0%,#08080b 58%,#100d13 100%);background-attachment:fixed}
+.app .side {background:linear-gradient(165deg,#171018ef,#0d0c11f5 58%,#0b0a0df6);
+  border-right:1px solid #6a41424f;box-shadow:8px 0 36px #0005}
+.app .brand {font-family:'Cinzel',Georgia,serif;color:#f6e9db;letter-spacing:.105em}
+.app .brand span:not(.sig) {font:9px 'DM Sans',sans-serif;color:#ad898c;letter-spacing:.21em}
+.app .sig {background:#ad4e4026;color:#ead3be;border-color:#97594a80}
+.app .nav button {border-radius:9px;color:#bfb2b8;transition:background .18s,border-color .18s,color .18s}
+.app .nav button:hover {background:#532d332c;border-color:#7c4a4a77;color:#f7e7da}
+.app .nav button.active {background:linear-gradient(90deg,#6a303e5b,#2c1d2947);
+  border-color:#96575c88;color:#fff2e7}
+.app main {max-width:1620px}
+.app .top {border-bottom:1px solid #4e383b59;padding-bottom:18px;align-items:center}
+.app h1, .app .hero h2 {font-family:'Cinzel',Georgia,serif;letter-spacing:.018em}
+.app h1 {font-size:clamp(24px,2.5vw,36px);color:#f4e8db}
+.app .eyebrow {color:#d2a599;letter-spacing:.17em;font-weight:800}
+.app .hero {border-color:#7d524a88;border-radius:22px;
+ background:radial-gradient(ellipse at 90% 20%,#bc4c4a1c,transparent 34%),
+ radial-gradient(ellipse at 8% 97%,#a9874a12,transparent 40%),
+ linear-gradient(122deg,#21171c,#0d0c11 62%,#1b131b);
+ box-shadow:0 21px 75px #0008}
+.app .hero:before {filter:none;opacity:.20}
+.app .hero h2 {color:#f3ded1;font-size:clamp(30px,4vw,60px);line-height:1.14}
+.app .hero p {color:#c0b3b7;line-height:1.7}
+.app .card {background:linear-gradient(160deg,#1b1920ee,#111016fa);
+ border:1px solid #55404799;border-radius:16px;box-shadow:0 8px 24px #0003}
+.app .card:hover {border-color:#6e4c5299}
+.app .btn {border-radius:9px;background:linear-gradient(170deg,#282029,#1b181e);
+ border:1px solid #56454f;color:#eee4e4;transition:transform .16s,border-color .16s,filter .16s}
+.app .btn:hover {transform:translateY(-1px);border-color:#9b6666;filter:brightness(1.08)}
+.app .btn.primary {background:linear-gradient(125deg,#ac494c,#a15b4f 48%,#71353b);
+ border-color:#ce7368;color:#fff8f3;box-shadow:0 9px 22px #6e253b36}
+.app .statval {color:#efc8b8}
+.app .statlabel,.app .label {color:#c4a2a6}
+.app .qicon {border-color:#98676055;color:#efbca8;background:#a3514e15}
+.app .section h2,.app .card h2 {color:#f8ebdd}
+.app .agent {border-color:#49363f;background:#131118}
+.app .agent.selected {background:#572f3d31;border-color:#ba666c}
+.app .agent .avatar {border-color:#865959;background:linear-gradient(135deg,#6b353e,#241721)}
+.app .agentname {color:#f6e3d8}
+.app .res {background:#19151b;border-color:#58424d}
+.app #agentDetail .resource .res:nth-child(1) strong {color:#ed9991}
+.app #agentDetail .resource .res:nth-child(2) strong {color:#e7c98e}
+.app #agentDetail .resource .res:nth-child(3) strong {color:#8fbbec}
+.app .field input,.app .field select,.app textarea {background:#120f16;border-color:#58424d;color:#fff2e8}
+.app .field input:focus,.app .field select:focus,.app textarea:focus {border-color:#bf796d;box-shadow:0 0 0 3px #b76a5821}
+.app .modal,.app .result {border-color:#80545c;background:linear-gradient(155deg,#211920,#111016)}
+.app .best {color:#f0d39b}
+.app .success {color:#a6cfb1}
+.app .fail {color:#ef989a}
+/* Ficha: a arte original dos hexágonos continua transparente;
+   cada botão mantém seu onclick e os atributos seguem dinâmicos. */
+#agentDetail .attrs.op-attribute-wheel {display:block;position:relative;max-width:510px;width:100%;
+ aspect-ratio:720 / 667;margin:8px auto 17px;min-height:0;overflow:visible}
+#agentDetail .op-attribute-wheel .op-attribute-art {position:absolute;inset:0;width:100%;height:100%;object-fit:contain;pointer-events:none;user-select:none}
+#agentDetail .op-attribute-wheel button.attr-roll {position:absolute;z-index:1;display:flex;
+ align-items:center;justify-content:center;min-width:0;width:9%;height:7%;
+ border:0!important;background:transparent!important;box-shadow:none!important;
+ padding:0!important;margin:0!important;transform:translate(-50%,-50%);
+ color:#f3e8de;border-radius:0!important}
+#agentDetail .op-attribute-wheel button.attr-roll label,
+#agentDetail .op-attribute-wheel button.attr-roll small {display:none!important}
+#agentDetail .op-attribute-wheel button.attr-roll b {color:inherit;font:900 clamp(17px,2.1vw,29px)/1 Georgia,serif;pointer-events:none}
+#agentDetail .op-attribute-wheel button.attr-roll:hover,
+#agentDetail .op-attribute-wheel button.attr-roll:focus-visible {
+ transform:translate(-50%,-50%) scale(1.16);color:#ffcd9f;outline:0;
+ background:transparent!important;border:0!important}
+#agentDetail .op-attribute-wheel button.attr-roll:focus-visible b {outline:2px dotted #d2a58c;outline-offset:4px}
+#agentDetail .op-attribute-wheel button[data-op-attr="agi"] {left:51.5%;top:16%}
+#agentDetail .op-attribute-wheel button[data-op-attr="for"] {left:23.9%;top:39.1%}
+#agentDetail .op-attribute-wheel button[data-op-attr="int"] {left:79.6%;top:39.1%}
+#agentDetail .op-attribute-wheel button[data-op-attr="pre"] {left:31.8%;top:73.8%}
+#agentDetail .op-attribute-wheel button[data-op-attr="vig"] {left:71.4%;top:73.8%}
+/* Tradutor paranormal incorporado à navegação principal */
+#v-tradutor .op-translate-layout {display:grid;grid-template-columns:minmax(260px,.8fr) minmax(320px,1.2fr);gap:16px}
+#v-tradutor .op-translator-panel {padding:24px}
+#v-tradutor .op-translator-panel h2 {font:600 25px 'Cinzel',Georgia,serif;margin:0 0 12px}
+#v-tradutor .op-translator-panel p {color:#bbaeb4}
+#v-tradutor .op-translator-panel textarea {display:block;min-height:150px;resize:vertical;width:100%;
+ border:1px solid #775458;border-radius:12px;padding:16px;background:#121017;color:#f7e9db;
+ font:16px/1.6 'DM Sans',sans-serif}
+#v-tradutor .op-translator-controls {display:flex;flex-wrap:wrap;gap:10px;margin:15px 0}
+#v-tradutor .op-glyph-display {display:flex;flex-wrap:wrap;align-content:flex-start;gap:2px;
+ min-height:240px;padding:18px;border-radius:14px;background:#0c0b10;border:1px solid #59464d;overflow:auto}
+#v-tradutor .op-glyph-cell {display:block;flex:none;width:46px;height:46px;background-repeat:no-repeat;background-size:460px 138px}
+#v-tradutor .op-glyph-space {display:block;flex:none;width:18px;height:46px}
+#v-tradutor .op-glyph-other {display:grid;place-items:center;flex:none;min-width:20px;height:46px;color:#e8bfa8}
+#v-tradutor .op-translation-explain {color:#a69ba3;font-size:12px;line-height:1.6;margin-top:15px}
+.op-preview-link {text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+@media(max-width:1040px){#v-tradutor .op-translate-layout{grid-template-columns:1fr}}
+@media(max-width:650px){
+ #agentDetail .attrs.op-attribute-wheel{max-width:400px}
+ #agentDetail .op-attribute-wheel button.attr-roll b{font-size:clamp(14px,4vw,24px)}
+ #v-tradutor .op-translator-panel{padding:14px}
+ .app .hero h2{font-size:clamp(28px,8vw,42px)}
+}
+@media(prefers-reduced-motion:reduce){.app .btn,.app .nav button{transition:none}}
